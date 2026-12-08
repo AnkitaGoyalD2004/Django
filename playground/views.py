@@ -9,4 +9,4 @@ from django.http import HttpResponse
 def say_hello(request):
 	# pull data from DB
 	# transform data
-	return HttpResponse('Hello Everyone')
+	return render(request , "hello.html" , {'name' : 'Ankita'})
